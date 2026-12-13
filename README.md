@@ -1,29 +1,24 @@
-# maxlongartist
+# Applied AI · Browser security · Blockchain analytics
 
-**Applied AI research · Browser security · Blockchain analytics**
+I build tools that check what software claims happened. A coding agent can pass a test by weakening it. A browser can accept a click and lose the form value. A transaction can succeed while the intended operation remains unconfirmed.
 
-I study how local AI models perform, how browser agents handle sensitive data and what blockchain records can tell us about a transaction.
+I work in **Python, TypeScript, JavaScript and Swift**. My public projects include runnable experiments, regression tests and standalone components from larger applications.
 
-## Featured research and engineering
+## Selected work
 
-| Project | Question | Evidence |
-| --- | --- | --- |
-| [Local inference benchmark](https://github.com/maxlongartist/local-inference-bench) | What happens to throughput when a model uses less host memory? | [22 recorded requests](https://github.com/maxlongartist/local-inference-bench/blob/main/measurements.csv) on an RTX 4060 Laptop GPU. Median short-request decode rates were 70.95 and 68.00 tokens/s across two configurations. |
-| [DreamHuntr](https://github.com/maxlongartist/dreamhuntr-reliability) | How can a browser agent protect applicant data and preserve human control? | [Origin checks and private file writes](https://github.com/maxlongartist/dreamhuntr-reliability#local-application-security), form verification and 33 regression tests. |
-| [Ethereum receipt checks](https://github.com/maxlongartist/ethereum-receipt-checks) | What does a successful transaction receipt actually prove? | [Simulated RPC responses](https://github.com/maxlongartist/ethereum-receipt-checks/blob/main/tests/test_chain.py) test block membership and finality checks while keeping application settlement separate. |
-
-## Market analytics and software
-
-- [Market Signal Lab](https://github.com/maxlongartist/market-signal-lab) screens Hyperliquid wallets for offsetting exposure and shares signal logic across Vest, Lighter and Robinhood Chain.
-- [Lighter Strategy Lab](https://github.com/maxlongartist/lighter-strategy-lab) models multi-timeframe market structure. [Vanguard](https://github.com/maxlongartist/vanguard-risk-engine) checks risk limits for pending orders and filled positions.
-- [Trading Desks](https://github.com/maxlongartist/trading-desks) and [Papertrade](https://github.com/maxlongartist/papertrade-extension) bring account and order controls into the browser. [Vest Silo](https://github.com/maxlongartist/vest-silo) monitors positions and drawdown on macOS.
-
-## Three questions you can test
-
-| Question | What the example shows |
+| Project | What I built and tested |
 | --- | --- |
-| [Can a retrieval model recognize the incident instead of learning the category?](https://github.com/maxlongartist/maxlongartist/blob/main/NOTES.md#retrieval) | Accuracy falls from 100% to 80% when related reports are held out together. |
-| [What changed in an extension update?](https://github.com/maxlongartist/maxlongartist/blob/main/NOTES.md#permissions) | A permission moves from optional to required even though its name stays the same. |
-| [How much token volume survived a chain reorganization?](https://github.com/maxlongartist/maxlongartist/blob/main/NOTES.md#transfers) | A raw sum of 32 units becomes 14 after selecting one branch and removing duplicates. |
+| [Agent evaluation harness](https://github.com/maxlongartist/agent-eval-harness) | Compared Python assertions before and after an agent edit. [Three examples](https://github.com/maxlongartist/agent-eval-harness/blob/main/cases.json) show why a successful exit code alone can miss a regression. |
+| [Local inference benchmark](https://github.com/maxlongartist/local-inference-bench) | Measured two memory configurations on an RTX 4060 Laptop GPU. Median short-request decode speed fell from **70.95 to 68.00 tokens/s** with the lower host-memory profile. [22 recorded requests](https://github.com/maxlongartist/local-inference-bench/blob/main/measurements.csv). |
+| [DreamHuntr](https://github.com/maxlongartist/dreamhuntr-reliability) | Built browser-agent safeguards for sensitive forms. [33 tests](https://github.com/maxlongartist/dreamhuntr-reliability/tree/main/tests/lib) cover origin checks, private file writes, field verification and human review. |
+| [Ethereum receipt checks](https://github.com/maxlongartist/ethereum-receipt-checks) | Checked chain identity, block membership and finality against RPC responses. [Failure cases](https://github.com/maxlongartist/ethereum-receipt-checks/blob/main/tests/test_chain.py) show where the evidence stops short of proving settlement. |
+| [Market Signal Lab](https://github.com/maxlongartist/market-signal-lab) | Built extensions for Vest and Lighter and a [Hyperliquid wallet screener](https://github.com/maxlongartist/market-signal-lab/tree/main/trader-confluence) that checks for offsetting exposure. |
+| [THEOMACHY](https://github.com/maxlongartist/theomachy-sim) | Built a deterministic TypeScript simulation. [Replay checks](https://github.com/maxlongartist/theomachy-sim/blob/main/test/transcript.ts) test whether recorded inputs can reproduce a claimed result. |
 
-These are small synthetic examples. [Read the methods and run the tests](https://github.com/maxlongartist/maxlongartist/blob/main/NOTES.md) with Python 3.10 or newer. No accounts, API keys or third-party packages needed.
+## More engineering work
+
+- **Networking and macOS** · [Gateway Scout](https://github.com/maxlongartist/gateway-scout) ranks VPN gateways when measurements are stale or missing. [Vest Silo](https://github.com/maxlongartist/vest-silo) monitors account positions in a native desktop widget.
+- **DeFi and market simulation** · [Liquidity Lab](https://github.com/maxlongartist/liquidity-lab) compares concentrated liquidity models. [Market Replay Lab](https://github.com/maxlongartist/market-replay-lab) tests quote timing and incomplete valuations.
+- **Risk and execution** · [Vanguard](https://github.com/maxlongartist/vanguard-risk-engine) accounts for pending orders. [Lighter Strategy Lab](https://github.com/maxlongartist/lighter-strategy-lab), [Trading Desks](https://github.com/maxlongartist/trading-desks) and [Papertrade](https://github.com/maxlongartist/papertrade-extension) cover market structure and browser tools.
+
+[Research notes and small experiments](https://github.com/maxlongartist/maxlongartist/blob/main/NOTES.md) · Retrieval leakage, extension permissions and blockchain reorganizations
