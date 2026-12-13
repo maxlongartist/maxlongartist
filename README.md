@@ -2,15 +2,18 @@
 
 **Applied AI research · Browser security · Blockchain analytics**
 
-I build tools for people working with live market data. My research focuses on how to tell when a result is misleading, whether the cause is overlap in an evaluation dataset or duplicate events in a blockchain feed.
+I build browser agents and market analysis tools. I’m interested in how software checks its own work. Did a form actually retain an answer? Does a wallet appear profitable because part of its exposure is hidden? Can a pending order use up a portfolio slot before it fills?
 
-## Selected software
+## Selected projects
 
-**[Papertrade](https://github.com/maxlongartist/papertrade-extension) · JavaScript, Chrome Manifest V3**  
-A browser extension for paired orders, conditional entries and wallet activity. A price trigger and a completed fill can happen at different times, so the interface makes queue state visible. The [privacy notes](https://github.com/maxlongartist/papertrade-extension/blob/main/PRIVACY.md) describe what stays in the browser and which services receive requests.
-
-**[Vest Silo](https://github.com/maxlongartist/vest-silo) · Swift, WebKit**  
-A compact macOS monitor for open positions, unrealized P&L and drawdown across accounts. It uses a separate WebKit session and can sit along a screen edge while the trading window is out of view.
+| Project | What to explore |
+| --- | --- |
+| [DreamHuntr](https://github.com/maxlongartist/dreamhuntr-reliability) · JavaScript | How an agent reads forms back, identifies ambiguous submit buttons and leaves consent to the applicant. |
+| [Market Signal Lab](https://github.com/maxlongartist/market-signal-lab) · JavaScript | Shared signal logic for Vest, Lighter and Robinhood Chain, plus [Hyperliquid wallet screening](https://github.com/maxlongartist/market-signal-lab/tree/main/trader-confluence) for offsetting positions. |
+| [Vanguard](https://github.com/maxlongartist/vanguard-risk-engine) · Python | A risk engine that counts pending orders alongside filled positions. [Regression tests](https://github.com/maxlongartist/vanguard-risk-engine/blob/main/test_risk.py) reproduce the edge cases. |
+| [Trading Desks](https://github.com/maxlongartist/trading-desks) · Manifest V3 | Vest Eval Desk and Lighter Stop Desk extensions, plus Vest Guard’s drawdown and payout calculations. |
+| [Papertrade](https://github.com/maxlongartist/papertrade-extension) · JavaScript | Paired orders, conditional entries and queue visibility. [Privacy notes](https://github.com/maxlongartist/papertrade-extension/blob/main/PRIVACY.md) document which data leaves the browser. |
+| [Vest Silo](https://github.com/maxlongartist/vest-silo) · Swift, WebKit | A macOS widget that tracks positions, unrealized P&L and drawdown across accounts. |
 
 ## Three questions you can test
 
