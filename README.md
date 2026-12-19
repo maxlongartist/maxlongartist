@@ -17,6 +17,8 @@ I work in **Python, TypeScript, JavaScript and Swift**. My public projects inclu
 
 ## More engineering work
 
+- **Local inference** · [EmberRun](https://github.com/maxlongartist/EmberRun) runs SmolLM2-135M on the CPU in C11 with a configurable resident weight budget and a local chat API. [Local Inference Bench](https://github.com/maxlongartist/local-inference-bench) records per-request timings and memory profiles.
+- **Browser privacy** · [Veilclip](https://github.com/maxlongartist/veilclip) is a Chrome extension that reviews and redacts sensitive text before copying, with no host permissions or background worker.
 - **Networking and macOS** · [Gateway Scout](https://github.com/maxlongartist/gateway-scout) ranks VPN gateways when measurements are stale or missing. [Vest Silo](https://github.com/maxlongartist/vest-silo) monitors account positions in a native desktop widget.
 - **DeFi and market simulation** · [Liquidity Lab](https://github.com/maxlongartist/liquidity-lab) compares concentrated liquidity models. [Market Replay Lab](https://github.com/maxlongartist/market-replay-lab) tests quote timing and incomplete valuations.
 - **Risk and execution** · [Vanguard](https://github.com/maxlongartist/vanguard-risk-engine) accounts for pending orders. [Lighter Strategy Lab](https://github.com/maxlongartist/lighter-strategy-lab), [Trading Desks](https://github.com/maxlongartist/trading-desks) and [Papertrade](https://github.com/maxlongartist/papertrade-extension) cover market structure and browser tools.
